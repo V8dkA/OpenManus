@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenManus Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- 头部 -->
+        <header class="chat-header">
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">OpenManus</span>
+            </div>
+            <div class="header-subtitle">AI Assistant</div>
+        </header>
+
+        <!-- 聊天记录区域 -->
+        <main class="chat-messages" id="chatMessages">
+            <!-- 欢迎消息 -->
+            <div class="message assistant">
+                <div class="message-avatar">
+                    <span>🤖</span>
+                </div>
+                <div class="message-content">
+                    <div class="message-bubble">
+                        你好！我是 OpenManus，有什么可以帮助你的吗？
+                    </div>
+                    <div class="message-time">刚刚</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 输入区域 -->
+        <footer class="chat-input-area">
+            <div class="input-container">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="输入消息..." 
+                    rows="1"
+                    autofocus
+                ></textarea>
+                <button id="sendButton" class="send-button" title="发送消息">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13"></path>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="input-hint">按 Enter 发送，Shift + Enter 换行</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
